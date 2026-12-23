@@ -3,18 +3,24 @@ name: positioning
 description: 'Work out what a business is really compared with and how to describe it, using April Dunford''s "Obviously Awesome". Part of Fix My Marketing. Use when someone says "nobody gets what we do", "we sound like everyone else", "we are always compared on price", "what should my headline or bio say", or "who is this for". Covers real alternatives, what only this business has, best-fit customers, category, and a one-line position.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Product Positioning Framework
 
-April Dunford's "Obviously Awesome" methodology: a structured, repeatable process for defining how your product is the best in the world at delivering something a well-defined set of customers cares a lot about. Positioning determines what customers compare you to, which features they notice, and ultimately whether they buy.
+Based on April Dunford's "Obviously Awesome": a structured, repeatable process for defining how your product is the best in the world at delivering something a well-defined set of customers cares a lot about. Positioning determines what customers compare you to, which features they notice, and ultimately whether they buy.
 
 ## Core Principle
 
 **Positioning is not messaging. Positioning is context.**
 
 Positioning defines the context within which customers evaluate your product -- what category they place you in, what alternatives they compare you against, and how they judge your value. Customers always evaluate relative to alternatives; there is no absolute product perception -- a product that seems expensive in one context seems cheap in another. Deliberately choose the context that makes your unique strengths obvious: get it right and messaging, sales, and pricing become dramatically easier; get it wrong and no amount of clever copywriting will save you.
+
+## Ground Rules
+
+- **Nothing invented.** Every claim, review, number, and comparison must be true. Where one is missing, write `[FACT NEEDED: …]` or `[REAL REVIEW NEEDED: …]`, and say who to ask.
+- **The examples are made up.** The companies, quotes, and results in this guide show the shape of an answer. Never pass them to a user as facts or typical results.
+- **Size it to the business.** The examples are mostly software companies. For a small or local business, five good customer conversations and one page are enough. Skip the workshop.
 
 ## Scoring
 
@@ -45,9 +51,11 @@ The 10 outputs of positioning, captured in one place. Steps 1-5 build the top fi
 | Sales Narrative | How do we tell this story in a sales conversation? | Problem -> old way -> new way -> our solution -> proof |
 | Messaging | What external headline derives from positioning? | "Financial planning that keeps up with your business" |
 
-See [references/positioning-canvas.md](references/positioning-canvas.md) when filling out the canvas for a real product -- it has the blank template plus three fully worked examples (B2B SaaS, consumer app, professional services).
+See [references/positioning-canvas.md](references/positioning-canvas.md) when filling out the canvas for a real product -- it has the blank template plus three made-up examples (B2B SaaS, consumer app, professional services).
 
 ## The 5-Step Positioning Process
+
+This is a shorter version of the process in Dunford's book, which has ten steps. The fill-in positioning statement on the canvas is a common marketing tool, not hers. Use it as a summary, never as copy.
 
 ### Step 1: Identify Your Competitive Alternatives
 
@@ -56,7 +64,7 @@ See [references/positioning-canvas.md](references/positioning-canvas.md) when fi
 **Why it works:** Customers always evaluate products relative to alternatives, so "differentiated" only has meaning against the real alternatives in your customer's mind.
 
 **Key insights:**
-- Interview 15-20 existing happy customers, not prospects -- they can tell you what they actually switched from
+- Interview 5-15 existing happy customers (all of them, if you have fewer), not prospects -- they can tell you what they actually switched from
 - The most common alternative is often not a product -- it's a spreadsheet, a manual process, or the status quo
 - "Do nothing" is your biggest competitor in many markets
 - Group similar alternatives ("general-purpose spreadsheets" rather than Excel, Sheets, Numbers)
@@ -231,8 +239,6 @@ See [references/team-exercise.md](references/team-exercise.md) when facilitating
 | Do you know what customers would use if you didn't exist? | Unknown competitive alternatives | Run the Step 1 happy-customer interviews on alternatives |
 | Can you articulate why best-fit customers choose you? | Value themes are unclear | Run the "So what?" mapping exercise |
 | Is your best-fit definition specific enough to target proactively? | Target is too broad | Analyze best customers for common actionable characteristics |
-
-See [references/case-studies.md](references/case-studies.md) when you want a worked precedent to model a real engagement on -- it walks through repositioning wins, niche discovery, and category creation end to end.
 
 ## Further Reading
 
