@@ -1,9 +1,9 @@
 ---
 name: full-plan
-description: 'The whole marketing plan for a founder, from positioning to attention, leads, and offers. The main command in Fix My Marketing. Use when someone says "use Fix My Marketing", "fix my marketing", "do my whole plan", or "where do I start with marketing", describes several problems at once, or is not sure which one they have. Works step by step with questions or all in one go, and checks that the pieces agree. For one job, use positioning, attention, leads, offers, or trust.'
+description: 'The whole marketing plan for a founder, from positioning to attention, leads, offers, and trust. The main command in Fix My Marketing. Use when someone says "use Fix My Marketing", "fix my marketing", "do my whole plan", or "where do I start with marketing", describes several problems at once, or is not sure which one they have. Works step by step with questions or all in one go, and checks that the pieces agree. For one job, use positioning, attention, leads, offers, or trust.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Fix My Marketing
@@ -146,7 +146,7 @@ Run the phases in order unless intake reordered them. Each phase reads what earl
 
 **Brief (fallback):** *Build it:* value rises with the result and how likely it seems, and falls with the wait and the work. Score all four from the buyer's side and fix the worst first. List every problem between buying and the result, solve each, cut what's costly and unloved, and add a guarantee aimed at the biggest fear. *Make it believable:* find the doubt in the buyer's own words and answer it with one lead principle, such as proof from someone like them, an honest drawback, or a fair comparison. Use a limit only when it's real.
 
-**Invoke:** First open `../offers/SKILL.md` and work from it, starting with the first step from Phase 3, the price, and what nearly stopped past buyers. Work out (a) the four value levers scored with the weakest named, (b) problems matched to solutions, (c) a guarantee the business can afford, and (d) a plain name. That skill's examples are mostly high-priced US offers, so scale them to the business. Only put a price on an extra if it has really been sold for that, and skip the 10x value stack. Then open `../trust/SKILL.md` and apply it to that offer. Work out (a) the main doubt and one lead principle, (b) an audit of existing proof and what to collect, (c) where each piece goes, (d) a message for people who've already said "I'll think about it", and (e) the honest-use test on every element.
+**Invoke:** First open `../offers/SKILL.md` and work from it, starting with the first step from Phase 3, the price, and what nearly stopped past buyers. Work out (a) the four value levers scored with the weakest named, (b) problems matched to solutions, (c) a guarantee the business can afford, and (d) a plain name. That skill's examples are mostly high-priced US offers, so scale them to the business. Only put a price on an extra if it has really been sold for that. Then open `../trust/SKILL.md` and apply it to that offer. Work out (a) the main doubt and one lead principle, (b) an audit of existing proof and what to collect, (c) where each piece goes, (d) a message for people who've already said "I'll think about it", and (e) the honest-use test on every element.
 
 **Decide with the user:** Is "too expensive" about price, or about doubt, wait, or work? Which guarantee would you honor without arguing? What are you willing to stop including?
 
