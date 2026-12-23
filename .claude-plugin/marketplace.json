@@ -1,0 +1,14 @@
+{
+  "name": "fix-my-marketing",
+  "description": "Marketing help for founders, from Fix My Marketing.",
+  "owner": {
+    "name": "billcolee"
+  },
+  "plugins": [
+    {
+      "name": "fix-my-marketing",
+      "source": "./plugins/fix-my-marketing",
+      "description": "Positioning, attention, leads, offers, and trust: help for founders whose marketing is not working, built from five well-known marketing books."
+    }
+  ]
+}
