@@ -3,7 +3,7 @@ name: trust
 description: 'Answer the doubt that stops people buying, using Robert Cialdini''s "Influence". Part of Fix My Marketing. Use when someone says "they say they will think about it", "they ask the price and vanish", or "people do not trust us yet", or wants better reviews, testimonials, proof, or a message to people who went quiet. Covers seven kinds of proof and persuasion, where each goes, and an honest-use test.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Influence Framework
