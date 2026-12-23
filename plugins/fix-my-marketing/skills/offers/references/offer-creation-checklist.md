@@ -167,8 +167,8 @@ Categorize each solution from Step 4:
 ### Price Calculation
 
 - Total estimated value: $_______
-- 10:1 ratio price: $_______ (value / 10)
-- 5:1 ratio price: $_______ (value / 5)
+- Lowest price that covers your costs, time, and tax with profit: $_______
+- What they'd spend on the next best option: $_______
 - **Your selected price:** $_______
 - **Justification:** _______________
 
@@ -176,7 +176,7 @@ Categorize each solution from Step 4:
 
 | Option | Terms | Total Revenue |
 |--------|-------|---------------|
-| Pay in full | $_______ one-time (include discount for paying upfront) | $_______ |
+| Pay in full | $_______ one-time  | $_______ |
 | Payment plan A | $_______ x ___ payments | $_______ |
 | Payment plan B | $_______ x ___ payments | $_______ |
 
@@ -184,56 +184,50 @@ Categorize each solution from Step 4:
 
 ### Bonus Stack Template
 
-**Bonus 1: "_______________" -- $_______  value**
+**Bonus 1: "_______________"**
 - Objection it addresses: _______________
 - What it includes: _______________
 - Delivery vehicle: _______________
-- Dollar value justification: _______________
+- Price people really pay for it, if any: _______________
 
-**Bonus 2: "_______________" -- $_______ value**
+**Bonus 2: "_______________"**
 - Objection it addresses: _______________
 - What it includes: _______________
 - Delivery vehicle: _______________
-- Dollar value justification: _______________
+- Price people really pay for it, if any: _______________
 
-**Bonus 3: "_______________" -- $_______ value**
+**Bonus 3: "_______________"**
 - Objection it addresses: _______________
 - What it includes: _______________
 - Delivery vehicle: _______________
-- Dollar value justification: _______________
+- Price people really pay for it, if any: _______________
 
-**Bonus 4: "_______________" -- $_______ value**
+**Bonus 4: "_______________"**
 - Objection it addresses: _______________
 - What it includes: _______________
 - Delivery vehicle: _______________
-- Dollar value justification: _______________
+- Price people really pay for it, if any: _______________
 
-**Bonus 5 (Partner Bonus): "_______________" -- $_______ value**
+**Bonus 5 (Partner Bonus): "_______________"**
 - Partner: _______________
 - What they provide: _______________
 - Value to customer: _______________
 
 ### Bonus Stack Summary
 
-| Component | Assigned Value |
-|-----------|---------------|
-| Core Offer | $_______ |
-| Bonus 1 | $_______ |
-| Bonus 2 | $_______ |
-| Bonus 3 | $_______ |
-| Bonus 4 | $_______ |
-| Bonus 5 (Partner) | $_______ |
-| **Total Value** | **$_______** |
-| **Your Price** | **$_______** |
-| **Value-to-Price Ratio** | **___:1** |
+| Extra | Doubt it answers | Keep or cut |
+|-------|------------------|-------------|
+| 1 | _______________ | ___ |
+| 2 | _______________ | ___ |
+| 3 | _______________ | ___ |
 
-**Check: Is the value-to-price ratio at least 10:1?** [ ] Yes [ ] No (if no, add bonuses or increase value of existing ones)
+**Check:** would a customer miss it if it were gone? If not, cut it. Never add extras or raise prices to make a total look bigger.
 
 ## Step 8: Choose Your Guarantee
 
 ### Guarantee Template
 
-**Guarantee type** (circle one): Unconditional / Conditional / Anti-Guarantee / Implied / Performance-Based
+**Guarantee type** (circle one): No conditions / With conditions / Legal minimum only / Proof instead / Tied to what you deliver
 
 **Guarantee name:** "The _______________ Guarantee"
 
@@ -253,8 +247,7 @@ Categorize each solution from Step 4:
 **Financial modeling:**
 - Estimated refund rate: ___%
 - Revenue impact of refunds (monthly): $_______
-- Estimated conversion lift from guarantee: ___%
-- Net revenue impact (lift minus refunds): $_______ (should be positive)
+- Can you afford it if one in ten claims? One in five? _______________
 
 ## Step 9: Add Scarcity and Urgency
 
@@ -311,10 +304,10 @@ Rate your completed offer on each element. Be honest.
 | **Perceived Likelihood** (proof, system, guarantee) | ___ | |
 | **Time Delay** (fast results, quick wins, speed) | ___ | |
 | **Effort & Sacrifice** (easy, done-for-you, minimal friction) | ___ | |
-| **Pricing** (value-based, 10:1 ratio, premium positioning) | ___ | |
-| **Bonuses** (named, valued, objection-addressing, stacked) | ___ | |
-| **Guarantee** (risk-reversing, named, bold, specific) | ___ | |
-| **Scarcity & Urgency** (real, ethical, compelling) | ___ | |
+| **Pricing** (covers costs, clearly worth it, tested) | ___ | |
+| **Bonuses** (each answers a real doubt) | ___ | |
+| **Guarantee** (specific, affordable, easy to claim) | ___ | |
+| **Scarcity & Urgency** (real, or left out: score 10 if you don't need any) | ___ | |
 | **Naming** (MAGIC formula, specific, memorable, testable) | ___ | |
 | **TOTAL** | ___ / 100 | |
 
@@ -343,43 +336,39 @@ THE PROMISE: [Your Dream Outcome statement]
 
 HERE'S WHAT YOU GET:
 
-CORE OFFER: [Name and description] -- $[Value]
+CORE OFFER: [Name and description]
   [2-3 bullet points describing what's included and the outcome]
 
-BONUS 1: [Name] -- $[Value] (FREE)
+BONUS 1: [Name] (only if it answers a real doubt)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 2: [Name] -- $[Value] (FREE)
+BONUS 2: [Name] (only if it answers a real doubt)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 3: [Name] -- $[Value] (FREE)
+BONUS 3: [Name] (only if it answers a real doubt)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 4: [Name] -- $[Value] (FREE)
+BONUS 4: [Name] (only if it answers a real doubt)
   [1-2 sentences on what it is and the objection it addresses]
 
-TOTAL VALUE: $[Sum of all components]
-
-YOUR INVESTMENT: $[Price]
-  [Payment plan option 1]
-  [Payment plan option 2]
+PRICE: $[Price]
+  [Payment plan, with the full total]
 
 GUARANTEE: [Named Guarantee]
   [Full guarantee statement]
 
-ACT NOW: [Scarcity/Urgency statement]
-  [Specific deadline or capacity limit]
+WHEN: [A real start date, deadline, or limit. Leave this out if there isn't one]
 ```
 
 ## Post-Launch Optimization Checklist
 
 After launching your Grand Slam Offer, track and optimize:
 
-- [ ] **Conversion rate:** What percentage of prospects buy? (Target: industry-dependent, but aim for 2x your previous rate)
-- [ ] **Refund rate:** Is the guarantee being claimed? (Target: under 10% for unconditional, under 5% for conditional)
+- [ ] **Conversion rate:** What percentage of prospects buy? (Compare with your own past rate)
+- [ ] **Refund rate:** Is the guarantee being claimed? (Compare with what you said you could afford)
 - [ ] **Customer results:** Are customers achieving the Dream Outcome? (Track and document)
 - [ ] **Objection patterns:** What objections still arise in sales conversations? (Address with new bonuses or messaging)
-- [ ] **Price sensitivity:** Are prospects negotiating on price? (If yes, increase perceived value or adjust positioning)
+- [ ] **Price sensitivity:** Are prospects negotiating on price? (If yes, ask what they're comparing you with)
 - [ ] **Testimonials:** Are you collecting proof from successful customers? (Get at least 5 in the first 30 days)
 - [ ] **Name performance:** Is the offer name resonating? (Test alternatives every quarter)
 - [ ] **Bonus utilization:** Which bonuses are customers actually using? (Cut unused ones, enhance popular ones)

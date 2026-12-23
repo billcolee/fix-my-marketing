@@ -8,7 +8,7 @@ This reference covers market selection criteria, demand validation techniques, t
 
 ### Criterion 1: Massive Pain
 
-The ideal market is in pain. Not mild discomfort -- genuine, urgent, keep-them-up-at-night pain. Pain motivates action far more than desire for pleasure. People will pay almost anything to make acute pain stop.
+The ideal market is in pain. Not mild discomfort -- genuine, urgent, keep-them-up-at-night pain. Pain motivates action far more than desire for pleasure. Never use that to pressure someone in crisis.
 
 **Signals of massive pain:**
 - They are actively searching for solutions (high search volume, active communities)
@@ -24,8 +24,8 @@ The ideal market is in pain. Not mild discomfort -- genuine, urgent, keep-them-u
 | 1-2 | Mild annoyance | "My website looks a bit dated" | Low -- will try free solutions first |
 | 3-4 | Moderate frustration | "I'm not getting enough leads" | Moderate -- will pay if solution is easy |
 | 5-6 | Significant problem | "I'm losing deals to competitors every month" | High -- actively looking for solutions |
-| 7-8 | Urgent crisis | "I'm going to miss payroll next month" | Very High -- will pay premium for speed |
-| 9-10 | Existential threat | "My business will fail if I don't fix this in 30 days" | Maximum -- price is barely a factor |
+| 7-8 | Urgent crisis | "Our booking system went down and we open on Saturday" | Very High -- speed matters most |
+| 9-10 | Someone in crisis | "I can't pay my staff" or "I can't cope" | Don't sell to this. Point them to proper help |
 
 **How to find massive pain:**
 - Read the top 50 posts in relevant subreddits and Facebook groups
@@ -85,7 +85,7 @@ You need to be able to find and reach your market efficiently. The best market i
 
 **How to validate ease of targeting:**
 - Can you name 3 specific places where 1,000+ of these people gather?
-- Can you buy a list, run a targeted ad, or join a community of these people?
+- Can you run a targeted ad, join a community, or partner with someone they already trust? (Check privacy and spam rules before contacting people from any list.)
 - Can you describe them in one sentence that they would recognize as themselves?
 - Is there an existing influencer or publication that already reaches them?
 

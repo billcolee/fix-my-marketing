@@ -1,6 +1,6 @@
 # Bonuses and Value Stacking: Making the Offer Irresistible
 
-Bonuses are the secret weapon of a Grand Slam Offer. They are not afterthoughts or throwaways -- they are strategically designed components that address specific objections, increase perceived value, and tip the decision in your favor. When done correctly, the total value of the bonuses alone exceeds the price of the offer, making the core product feel free. This reference covers the bonus design framework, dollar value assignment, stacking strategies, partner bonuses, and naming tactics.
+A bonus is an extra that answers a doubt or removes a problem. One useful extra beats five impressive ones, and many small businesses don't need any. This reference covers how to design them, when to show a price, what order to use, partner extras, and names. The examples are made up.
 
 ## The Bonus Design Framework
 
@@ -46,50 +46,22 @@ Every bonus in a Grand Slam Offer must serve one of these purposes:
 - Custom physical products
 - Anything requiring per-customer labor at scale
 
-## How to Assign Dollar Values
+## When to Show a Price
 
-### The Three Methods
+Show a price beside an extra only if you've really sold it on its own for that price, or anyone can buy it for that today.
 
-Every bonus needs a dollar value. This value appears in your offer stack and contributes to the total perceived value. The value must be honest and defensible.
+| Situation | What to write |
+|-----------|---------------|
+| You sell it separately for £40 | "Includes the £40 starter kit" |
+| A partner sells it for £15 a month | "Includes 3 months of [partner], normally £15 a month" |
+| You made it for this offer | Say what it does: "The checklist we use on every job" |
 
-**Method 1: Market Price Comparison**
+**Don't work out a price from:**
+- how long it took you to make
+- what it might earn the customer
+- what a consultant would charge for something similar
 
-What would someone pay for this on the open market?
-
-| Bonus | Market Comparison | Assigned Value |
-|-------|------------------|----------------|
-| Template library (50 templates) | Similar template packs sell for $197-$497 | $297 |
-| Recorded masterclass (2 hours) | Online courses of similar length sell for $197-$997 | $497 |
-| Private community (1 year) | Similar communities charge $49-$199/month | $1,188 ($99/mo x 12) |
-| Assessment tool | Consultants charge $500-$2,000 for similar assessments | $750 |
-
-**Method 2: Time-to-Create Calculation**
-
-How much time and expertise went into creating this, and what would it cost to hire someone to create it?
-
-| Bonus | Creation Investment | Assigned Value |
-|-------|-------------------|----------------|
-| Swipe file of 100 winning ads | 40 hours of research + design at $150/hr | $997 (rounded from $6,000 to remain credible) |
-| Legal contract templates (5 templates) | 10 hours of attorney time at $400/hr | $2,000 |
-| Custom spreadsheet with 20 formulas | 15 hours of development at $100/hr | $500 |
-
-**Method 3: Outcome Value**
-
-What is the result of using this bonus worth to the customer?
-
-| Bonus | Outcome | Assigned Value |
-|-------|---------|----------------|
-| Lead generation template that generates 10 leads | 10 leads x $500 average value = $5,000 | $997 (conservative fraction of outcome) |
-| Hiring scorecard that prevents one bad hire | Average cost of a bad hire: $15,000 | $1,500 |
-| Tax optimization guide that saves $3,000-$10,000 | Direct savings | $2,000 |
-
-### Dollar Value Guidelines
-
-- **Be honest.** The value should be what someone would actually pay. If you would not buy it at that price, neither would anyone else.
-- **Be specific.** "$297 value" is more believable than "$300 value" because specificity implies precision.
-- **Be conservative.** Slightly understating value is better than obviously overstating it. Credibility is more important than a big number.
-- **Round down, not up.** If the calculated value is $1,274, use $997 or $1,200. Never round up to $1,500.
-- **Use odd numbers.** $497, $997, $1,297 feel more researched than $500, $1,000, $1,300.
+Those numbers are guesses, and people can tell. In many countries, advertising a price nobody has paid is also against the rules.
 
 ## Stacking Order Strategies
 
@@ -97,27 +69,27 @@ The order in which you present bonuses affects their perceived value and the ove
 
 ### Strategy 1: Descending Value (Anchor High)
 
-Present the most valuable bonus first. This sets an anchor that makes subsequent bonuses feel like additional windfalls.
+Present the most valuable bonus first. People may not read past the first.
 
-**When to use:** When you have one standout bonus that is clearly more valuable than the others. The big number at the top sets the tone.
+**When to use:** When one extra matters far more than the others.
 
 **Example:**
-1. Bonus 1: Private Coaching Call Library (52 recordings) -- $4,997 value
-2. Bonus 2: Template Vault (100+ templates) -- $1,997 value
-3. Bonus 3: Quick-Start Implementation Kit -- $997 value
-4. Bonus 4: Resource Guide and Tool Recommendations -- $297 value
+1. Bonus 1: Private Coaching Call Library (52 recordings)
+2. Bonus 2: Template Vault (100+ templates)
+3. Bonus 3: Quick-Start Implementation Kit
+4. Bonus 4: Resource Guide and Tool Recommendations
 
 ### Strategy 2: Ascending Value (Build to a Climax)
 
 Start with smaller bonuses and build to the biggest one. This creates a sense of escalating generosity that peaks right before the price reveal.
 
-**When to use:** On sales calls, webinars, and live presentations where you control the pacing. The "and wait, there's more" effect builds excitement.
+**When to use:** On sales calls, webinars, and live presentations where you control the pacing.
 
 **Example:**
-1. Bonus 1: Quick-Reference Cheat Sheet -- $97 value
-2. Bonus 2: Swipe File Collection -- $497 value
-3. Bonus 3: Monthly Group Coaching (12 months) -- $2,400 value
-4. Bonus 4: Done-For-You Campaign Setup -- $5,000 value
+1. Bonus 1: Quick-Reference Cheat Sheet
+2. Bonus 2: Swipe File Collection
+3. Bonus 3: Monthly Group Coaching (12 months)
+4. Bonus 4: Done-For-You Campaign Setup
 
 ### Strategy 3: Objection Sequence
 
@@ -126,10 +98,10 @@ Order bonuses by the sequence in which objections arise in the buyer's mind. Add
 **When to use:** On sales pages where the reader processes information linearly. Each bonus neutralizes the next objection in the reader's mind.
 
 **Example:**
-1. Bonus 1 (addresses "I don't have time"): Quick-Start Templates -- $497 value
-2. Bonus 2 (addresses "I'm not technical"): Tech Setup Video Walkthroughs -- $997 value
-3. Bonus 3 (addresses "What if I get stuck?"): 90-Day Support Access -- $1,500 value
-4. Bonus 4 (addresses "Will this work in my industry?"): Industry Case Studies -- $750 value
+1. Bonus 1 (addresses "I don't have time"): Quick-Start Templates
+2. Bonus 2 (addresses "I'm not technical"): Tech Setup Video Walkthroughs
+3. Bonus 3 (addresses "What if I get stuck?"): 90-Day Support Access
+4. Bonus 4 (addresses "Will this work in my industry?"): Industry Case Studies
 
 ## Partner and Affiliate Bonuses
 
@@ -146,18 +118,18 @@ Partner bonuses allow you to add high-value components to your offer at zero cos
 
 | Your Offer | Complementary Partner | Partner Bonus |
 |------------|----------------------|---------------|
-| Marketing coaching | Email marketing software | 3-month free subscription ($297 value) |
-| Fitness program | Supplement company | $50 store credit + free shaker bottle ($75 value) |
-| Business course | Accounting software | 6-month free plan ($354 value) |
-| Agency services | Stock photo service | 1-year premium access ($199 value) |
-| SaaS product | Integration partner | Free premium integration setup ($500 value) |
+| Marketing coaching | Email marketing software | 3-month free subscription |
+| Fitness program | Supplement company | $50 store credit + free shaker bottle |
+| Business course | Accounting software | 6-month free plan |
+| Agency services | Stock photo service | 1-year premium access |
+| SaaS product | Integration partner | Free premium integration setup |
 
 ### Approaching Partners
 
 **The pitch framework:**
 - "I have [X] customers in [niche] who are a perfect fit for your product."
 - "I'd like to include [your product] as a bonus in my offer, which would introduce you to [X] qualified prospects."
-- "In return, I'll feature you prominently and your product will be positioned as a [$value] bonus."
+- "In return, I'll feature you prominently and I'll show your normal price beside it."
 - "This is a win-win: my customers get more value, your product gets qualified exposure."
 
 **Tips:**
@@ -202,12 +174,10 @@ A named bonus feels more real, more valuable, and more proprietary than a generi
 Before finalizing your bonus stack, run through this checklist:
 
 - [ ] Does each bonus address a specific, identified objection?
-- [ ] Does each bonus have a clear, defensible dollar value?
+- [ ] Is every price shown one that people really pay?
 - [ ] Are the bonuses high-value/low-cost to deliver?
-- [ ] Does the total bonus value exceed the price of the offer?
-- [ ] Does the total bonus value plus core offer value equal at least 10x the price?
 - [ ] Is each bonus named distinctively?
-- [ ] Are there 3-7 bonuses (not too few, not overwhelming)?
+- [ ] Is there any extra nobody would miss? Cut it
 - [ ] Do the bonuses cover different objection categories (time, skill, support, proof)?
 - [ ] Is there at least one partner bonus if possible?
 - [ ] Would you personally find these bonuses valuable if you were the customer?
@@ -218,13 +188,13 @@ Before finalizing your bonus stack, run through this checklist:
 
 Adding 15 mediocre bonuses to make the stack look impressive. This dilutes perceived quality and overwhelms the prospect.
 
-**Fix:** 3-5 excellent bonuses beat 15 mediocre ones. Each bonus should be something you could sell on its own.
+**Fix:** One to three good ones beat 15 mediocre ones. Each bonus should be something you could sell on its own.
 
 ### Mistake 2: Inflated Values
 
 Assigning a $10,000 value to a 3-page PDF. The prospect knows it is not worth that, and now they question all your other claims.
 
-**Fix:** Use the three valuation methods above. When in doubt, undervalue rather than overvalue.
+**Fix:** Only show prices people really pay. Otherwise, say what it does.
 
 ### Mistake 3: Irrelevant Bonuses
 

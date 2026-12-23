@@ -1,8 +1,8 @@
 # Naming Your Offer: The MAGIC Formula
 
-The name of your offer is the first thing a prospect sees and the last thing they remember. A great name pre-qualifies the right audience, communicates the outcome, creates curiosity, and makes the offer memorable. A mediocre name requires explanation, wastes attention, and makes marketing harder. Naming is the single most testable and improvable element of any offer -- a name change alone has been known to double conversion rates.
+The name of your offer is the first thing a prospect sees and the last thing they remember. A great name pre-qualifies the right audience, communicates the outcome, creates curiosity, and makes the offer memorable. A mediocre name requires explanation, wastes attention, and makes marketing harder. A name is quick to change and easy to test.
 
-This reference covers the MAGIC formula in detail, provides 20+ real examples across industries, explains A/B testing strategies for offer names, and lists the naming dos and don'ts.
+This reference covers the MAGIC formula in detail, gives made-up examples across industries, explains testing strategies for offer names, and lists the naming dos and don'ts.
 
 ## The MAGIC Formula
 
@@ -122,58 +122,60 @@ The container word tells the prospect the format of the offer. It answers: "What
 - Avoid overused container words in your industry (if everyone has a "masterclass," call yours a "system")
 - The container word subtly communicates price tier: "Challenge" sounds free-to-cheap. "Accelerator" sounds premium.
 
-## 20+ Name Examples Across Industries
+## Name Examples Across Industries
+
+These are made up to show the pattern. **Only put a result in a name if most customers really get it.** If you can't show that, name the thing you do, who it's for, or how long it takes: "The 14-Day Website for Tradespeople".
 
 ### SaaS / Software
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The Pipeline Accelerator: 3x Your Qualified Demos in 90 Days" | M: (implied: your pipeline is broken), A: sales teams, G: 3x demos, I: 90 days, C: Accelerator |
+| "The 30-Day Demo Follow-Up System for Sales Teams" | M: (implied: demos go cold), A: sales teams, G: follow up every demo, I: 30 days, C: System |
 | "The Revenue Engine Blueprint for B2B SaaS" | M: (implied: systematic), A: B2B SaaS, G: revenue, I: (implied), C: Blueprint |
-| "The Churn Killer System: Cut Customer Churn by 50% in 60 Days" | M: (problem-driven), A: subscription businesses, G: 50% churn reduction, I: 60 days, C: System |
-| "Zero-to-Launch SaaS Bootcamp: Your First 100 Customers" | M: (launch event), A: SaaS founders, G: 100 customers, I: (implied), C: Bootcamp |
+| "The First-Month Onboarding System for Subscription Apps" | M: (problem-driven), A: subscription apps, G: better onboarding, I: first month, C: System |
+| "The SaaS Launch Bootcamp: Live in 6 Weeks" | M: (launch event), A: SaaS founders, G: launch, I: 6 weeks, C: Bootcamp |
 
 ### Coaching / Consulting
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The 6-Figure Freelancer Blueprint: $5K to $15K Months in 120 Days" | M: (aspiration), A: freelancers, G: $15K/month, I: 120 days, C: Blueprint |
+| "The First Retainer Plan for Freelance Designers" | M: (implied: income is uneven), A: freelance designers, G: a first retainer, I: (none), C: Plan |
 | "The Client Acquisition Accelerator for Consultants" | M: (implied: you need more clients), A: consultants, G: client acquisition, I: (implied), C: Accelerator |
-| "Fully Booked in 90: The Therapist's Practice Growth System" | M: (implied: you have empty slots), A: therapists, G: fully booked, I: 90 days, C: System |
-| "The Executive Presence Masterclass: Command Any Room in 30 Days" | M: (aspiration), A: executives, G: command any room, I: 30 days, C: Masterclass |
+| "The Quiet Weeks Plan for Private Therapists" | M: (implied: you have empty slots), A: therapists, G: fill quiet weeks, I: (none), C: Plan |
+| "The Board Meeting Workshop for New Directors" | M: (first board meeting), A: new directors, G: present to the board, I: (none), C: Workshop |
 
 ### E-Commerce
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The Summer Body Starter Kit: 30-Day Transformation System" | M: summer (seasonal), A: (fitness seekers), G: transformation, I: 30 days, C: System/Kit |
-| "The Clear Skin Blueprint: Your 60-Day Journey to Confidence" | M: (problem-driven), A: acne sufferers, G: clear skin + confidence, I: 60 days, C: Blueprint |
+| "The Back-to-the-Gym Starter Kit" | M: (coming back after a break), A: lapsed gym-goers, G: start again, I: (none), C: Kit |
+| "The Three-Step Kit for Sensitive Skin" | M: (problem-driven), A: people with sensitive skin, G: a simple routine, I: (none), C: Kit |
 | "The Home Chef's Meal Prep Vault: 200 Recipes in 5 Categories" | M: (implied: you're tired of meal planning), A: home chefs, G: 200 recipes, I: (implied), C: Vault |
 
 ### Agency / Services
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The 50-Lead Guarantee: Qualified Appointments in 60 Days" | M: (performance promise), A: B2B businesses, G: 50 leads, I: 60 days, C: (implied service) |
-| "The SEO Dominance System for Dental Practices" | M: (aspiration), A: dental practices, G: SEO dominance, I: (implied), C: System |
+| "The 14-Day Website for Tradespeople" | M: (speed), A: tradespeople, G: a finished website, I: 14 days, C: (implied service) |
+| "The Local Search Tune-Up for Dental Practices" | M: (problem: hard to find), A: dental practices, G: fix local search basics, I: (implied), C: Tune-Up |
 | "The Brand Launch Intensive: Go from Idea to Market in 14 Days" | M: (speed), A: new brands, G: idea to market, I: 14 days, C: Intensive |
 
 ### Info Products / Courses
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The SaaS Launch Masterclass: Your First 100 Paying Customers" | M: (launch event), A: SaaS founders, G: 100 customers, I: (implied), C: Masterclass |
+| "The First Customers Masterclass for SaaS Founders" | M: (launch event), A: SaaS founders, G: first customers, I: (implied), C: Masterclass |
 | "The AI Copywriting Formula: Write Sales Pages in 2 Hours, Not 2 Weeks" | M: AI (trend), A: copywriters/marketers, G: sales pages in 2 hours, I: 2 hours, C: Formula |
-| "The Podcast Profit Playbook: Monetize Your Show in 90 Days" | M: (implied: you have a podcast making no money), A: podcasters, G: monetize, I: 90 days, C: Playbook |
+| "The First Sponsor Playbook for Podcasters" | M: (implied: no sponsor yet), A: podcasters, G: pitch a first sponsor, I: (none), C: Playbook |
 | "Zero to Funded: The Startup Fundraising Bootcamp" | M: (aspiration), A: startup founders, G: funded, I: (implied), C: Bootcamp |
 
 ### Local Business
 
 | Name | MAGIC Breakdown |
 |------|----------------|
-| "The Google Maps Domination System for Local Businesses" | M: (problem: visibility), A: local businesses, G: Google Maps domination, I: (implied), C: System |
-| "The Fully Booked Salon Blueprint: Fill Every Chair in 60 Days" | M: (problem: empty chairs), A: salon owners, G: fill every chair, I: 60 days, C: Blueprint |
-| "The Restaurant Revenue Accelerator: Double Weeknight Traffic in 90 Days" | M: (problem: slow weeknights), A: restaurant owners, G: double traffic, I: 90 days, C: Accelerator |
+| "The Google Maps Tidy-Up for Local Shops" | M: (problem: visibility), A: local shops, G: a correct, complete listing, I: (implied), C: Tidy-Up |
+| "The Empty Tuesday Plan for Salons" | M: (problem: empty chairs), A: salon owners, G: fill quiet days, I: (none), C: Plan |
+| "The Slow Tuesday Playbook for Restaurants" | M: (problem: slow weeknights), A: restaurant owners, G: busier weeknights, I: (none), C: Playbook |
 
 ## A/B Testing Offer Names
 
@@ -190,11 +192,11 @@ The container word tells the prospect the format of the offer. It answers: "What
 
 ### How to Test
 
-**Method 1: Ad headline testing.** Run the same ad with different offer names as headlines. The name with the highest click-through rate wins.
+**Method 1: Ad headline testing.** Run the same ad with different offer names as headlines. Compare how many people buy or get in touch, not just how many click.
 
 **Method 2: Landing page split test.** Create two identical landing pages with different offer names. Split traffic 50/50 and measure conversion rate.
 
-**Method 3: Email subject line test.** Send the same email to two segments with different offer names in the subject line. Higher open rate = better name.
+**Method 3: Email subject line test.** Send the same email to two segments with different offer names in the subject line. Open rates are unreliable, so compare replies or sales.
 
 **Method 4: Social media poll.** Post two name options and ask your audience to vote. Quick and directional, though not as rigorous as a conversion test.
 
@@ -203,8 +205,8 @@ The container word tells the prospect the format of the offer. It answers: "What
 ### Testing Best Practices
 
 - Test one variable at a time (change the container word, not the entire name)
-- Run each test for at least 100 impressions per variant (more is better)
-- The winning name is the one that generates higher conversion, not higher clicks
+- A few hundred views won't tell you much. Wait until each version has brought in enough customers that one more wouldn't change the answer
+- The winning name is the one that brings more customers, not more clicks
 - After finding a winner, test it against a new challenger
 - Revisit naming every 6-12 months as your market evolves
 

@@ -84,11 +84,11 @@ Plot each solution on this 2x2 matrix:
 | **Low Cost to Deliver** | **STACK** (include and highlight) | **CONSIDER** (include if it supports other elements) |
 | **High Cost to Deliver** | **PREMIUM** (include in high-tier only) | **TRIM** (remove from the offer) |
 
-**STACK quadrant (high value, low cost):** These are your power plays. Templates, recorded trainings, community access, swipe files, checklists, and digital tools. Include as many of these as possible. They cost you almost nothing but dramatically increase perceived value.
+**STACK quadrant (high value, low cost):** These are your power plays. Templates, recorded trainings, community access, swipe files, checklists, and digital tools. Include the ones that solve a problem customers have mentioned.
 
 **PREMIUM quadrant (high value, high cost):** Done-for-you services, 1-on-1 coaching, custom development. Include these in your highest-priced tier or as the core of a premium offer. These are what justify the highest prices.
 
-**CONSIDER quadrant (low value, low cost):** These do not move the needle much, but if they cost nothing, they can pad the offer. PDF guides, basic email sequences, simple checklists. Use sparingly to avoid diluting the offer.
+**CONSIDER quadrant (low value, low cost):** These do not move the needle much, but if they cost nothing and someone has asked for them, include them. Otherwise leave them out.
 
 **TRIM quadrant (low value, high cost):** Cut these ruthlessly. They drain your margin without meaningfully increasing conversions. Examples: unlimited 1-on-1 support for a low-ticket product, custom deliverables for every customer at scale.
 
@@ -127,16 +127,13 @@ Most Grand Slam Offers benefit from 2-3 tiers. Each tier serves a different cust
 - Each tier must feel complete (no one should feel cheated at any level)
 - Higher tiers add speed, ease, and personal attention -- not content
 - Price jumps between tiers should feel proportional to the value added
-- The middle tier is typically where most customers land (the "decoy effect" drives this)
+- Each tier should be right for someone. Don't add one just to make another look good
 
-### The Decoy Effect in Offer Tiers
+### Keeping Tiers Honest
 
-When you present three options, the middle option becomes the most popular because:
-- The low tier feels "too basic"
-- The high tier feels "too expensive"
-- The middle tier feels "just right"
-
-You can use this deliberately by making the middle tier your ideal customer outcome and pricing the other tiers to push people toward it.
+- Say who each tier is for: "Pick this if you want to do it yourself"
+- Recommend one, and say why
+- If a customer needs only the cheapest, tell them
 
 ## Assembling the Final Offer
 
@@ -145,42 +142,36 @@ You can use this deliberately by making the middle tier your ideal customer outc
 Present your offer as a stack of individually valuable components:
 
 ```
-CORE OFFER: [Name] — $[Value]
+CORE OFFER: [Name]
   [Description of the main deliverable]
 
-BONUS 1: [Name] — $[Value]
+BONUS 1: [Name]
   [Description addressing Objection #1]
 
-BONUS 2: [Name] — $[Value]
+BONUS 2: [Name]
   [Description addressing Objection #2]
 
-BONUS 3: [Name] — $[Value]
+BONUS 3: [Name]
   [Description addressing Objection #3]
 
-BONUS 4: [Name] — $[Value]
+BONUS 4: [Name]
   [Description addressing Objection #4]
 
 GUARANTEE: [Named Guarantee]
   [Specific terms of risk reversal]
 
-TOTAL VALUE: $[Sum of all components]
-YOUR INVESTMENT: $[Price]
+PRICE: [Price, with any payment plan and its total]
 ```
 
-### Value Stack Arithmetic
+### Is It Worth the Price?
 
-The sum of all individually priced components should be at least 10x the asking price:
+Don't add up invented values to make the price look small. Ask instead:
 
-| Component | Assigned Value |
-|-----------|---------------|
-| Core Program (12-Week Accelerator) | $5,000 |
-| Bonus 1: Template Library | $1,500 |
-| Bonus 2: Private Community (1 year) | $2,400 |
-| Bonus 3: Weekly Q&A Recordings | $3,600 |
-| Bonus 4: Quick-Start Implementation Guide | $500 |
-| **Total Value** | **$13,000** |
-| **Your Price** | **$997** |
-| **Value-to-Price Ratio** | **13:1** |
+- What does the problem cost them now, in their own numbers?
+- What else would they spend to fix it?
+- Would your last three customers say it was worth it?
+
+If you can't answer those, talk to customers before you change the offer.
 
 ### The "Everything They Need, Nothing They Don't" Test
 
@@ -190,7 +181,7 @@ Before finalizing, run this test on every component:
 - [ ] Does this component address a specific, identified problem or objection?
 - [ ] Can I deliver this component at a cost that maintains healthy margins?
 - [ ] Would removing this component meaningfully reduce the offer's appeal?
-- [ ] Can I assign a defensible dollar value to this component?
+- [ ] Has a customer asked for this, or got stuck without it?
 
 If any component fails 3 or more of these checks, consider removing it. A focused, valuable offer beats a bloated, overwhelming one.
 

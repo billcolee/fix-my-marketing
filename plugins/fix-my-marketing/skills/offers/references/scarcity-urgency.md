@@ -69,7 +69,7 @@ The most powerful offers use both together: limited spots that must be claimed b
 - Once depleted, remove the bonus from the offer page
 
 **Example:**
-- "The first 20 buyers also receive a complimentary 1-on-1 Strategy Call ($500 value)."
+- "The first 20 buyers also receive a complimentary 1-on-1 Strategy Call."
 - "Order by Friday and receive The Quick-Start Implementation Kit (not available after Friday)."
 
 ### Pattern 4: Capacity-Based Scarcity
@@ -125,7 +125,7 @@ The most powerful offers use both together: limited spots that must be claimed b
 **Why it works:** Reduces the sting of urgency (they can still buy later) while rewarding speed (but they'll miss the bonus).
 
 **Example:**
-- "Purchase by midnight Friday and receive The Implementation Sprint Bonus ($1,500 value). After Friday, the course is still available, but this bonus is not."
+- "Purchase by midnight Friday and receive The Implementation Sprint Bonus. After Friday, the course is still available, but this bonus is not."
 - "Early bird registration (by March 1): includes VIP dinner with speakers. After March 1: standard registration only."
 
 ### Technique 3: Price Escalation

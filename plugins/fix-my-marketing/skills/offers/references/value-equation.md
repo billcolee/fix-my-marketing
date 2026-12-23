@@ -122,26 +122,18 @@ Effort & Sacrifice includes everything the customer must do, endure, or give up 
 | 7-8 | Low effort, mostly done-for-you, minimal decisions | "We build it, you approve it. 3 decisions total." |
 | 9-10 | Zero effort, fully done-for-you, no sacrifice | "We handle everything. You just collect the results." |
 
-## Composite Value Score
+## Find the Weakest Lever
 
-Rate your offer on each lever (1-10) and calculate the composite:
+Score each lever from 1 to 10, where 10 is always good for the customer:
 
-| Lever | Your Score (1-10) | Weight |
-|-------|-------------------|--------|
-| Dream Outcome | ___ | Numerator (multiply) |
-| Perceived Likelihood | ___ | Numerator (multiply) |
-| Time Delay (invert: 10 = fast) | ___ | Denominator (divide) |
-| Effort & Sacrifice (invert: 10 = easy) | ___ | Denominator (divide) |
+| Lever | 10 means | Your score |
+|-------|----------|------------|
+| Dream Outcome | They badly want this | ___ |
+| Perceived Likelihood | They believe it will work for them | ___ |
+| Time Delay | They see something useful quickly | ___ |
+| Effort & Sacrifice | It's easy for them | ___ |
 
-**Composite formula:** (Dream Outcome x Perceived Likelihood) / (Time Delay inverted x Effort inverted)
-
-Where "inverted" means: if your Time Delay score is 8 (fast), use 8. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. A poor score yields (2 x 2) / (8 x 8) = 0.06.
-
-**Interpretation:**
-- 50-100: Grand Slam Offer territory. You can charge premium prices.
-- 20-49: Strong offer. Room to optimize one or two levers.
-- 5-19: Average offer. Multiple levers need work.
-- Below 5: Weak offer. Likely competing on price. Needs fundamental redesign.
+Don't combine the scores into one number. Fix the lowest one first, because that's usually what's stopping people. Then ask three customers whether they'd score it the same way.
 
 ## Lever Interaction Effects
 
@@ -149,7 +141,7 @@ The four levers do not operate independently. They interact in powerful ways:
 
 ### Speed + Ease = Premium Pricing
 
-When you deliver fast results (low Time Delay) with minimal effort (low Effort & Sacrifice), you can charge almost anything. This is why done-for-you agencies command 5-10x the price of courses teaching the same thing.
+When you deliver fast results (low Time Delay) with minimal effort (low Effort & Sacrifice), people will often pay more. It's why having something done for you usually costs more than a course that teaches it.
 
 ### Proof + Guarantee = Unstoppable Confidence
 
@@ -179,7 +171,7 @@ Map the timeline from purchase to first result. Then map purchase to full result
 
 ### Exercise 4: Proof Stack Inventory
 
-Count your current proof assets: testimonials, case studies, data points, credentials, media mentions, awards. If you have fewer than 20 distinct proof elements, make collecting proof your #1 priority for the next 30 days.
+Count your current proof assets: testimonials, case studies, data points, credentials, media mentions, awards. If you have fewer than three you'd happily show a stranger, collect more before anything else.
 
 ### Exercise 5: Dream Outcome Reframe
 
