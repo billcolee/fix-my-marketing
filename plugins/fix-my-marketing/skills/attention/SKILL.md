@@ -3,7 +3,7 @@ name: attention
 description: 'Write hooks, headlines, ads, and Reel, TikTok, or YouTube scripts that stop the right person, using Eugene Schwartz''s "Breakthrough Advertising". Part of Fix My Marketing. Use when someone asks for a hook, ad, script, or content idea, or says "our posts get no views", "our ads stopped working", or "everyone says the same thing". Covers desire, what the audience already knows, crowded markets, 38 headline patterns, and building belief.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Breakthrough Advertising Framework
