@@ -113,7 +113,7 @@ Every value claim must be supported by proof. Unsubstantiated value claims are j
 | **Third-party validation** | Strong | G2 Leader, Gartner mention, industry award | When prospects trust the source |
 | **Demo/proof of concept** | Strong | Live demo showing the capability | When seeing is believing |
 | **Data/benchmark** | Strong | "Our platform processes 10x more data sources than the next-closest alternative" | When the data is verifiable |
-| **Certification** | Moderate | SOC 2, HIPAA, ISO 27001 | When compliance is a value theme |
+| **Certification** | Moderate | SOC 2, ISO 27001 | When compliance is a value theme |
 | **Free trial/freemium** | Strong | Let customers verify the value themselves | When the product's value is self-evident in use |
 
 ### Proof Point Matrix
@@ -124,7 +124,7 @@ For each value theme, document at least 2-3 proof points:
 |-------------|---------------|---------------|---------------|
 | Proactive problem resolution | Customer: Acme reduced tickets 43% | Demo: live anomaly detection | G2 rating: 4.8/5 for monitoring |
 | Time back for strategic work | Customer: Beta Corp saves 3 days per quarter-close | Benchmark: 200+ data sources processed in real-time | Testimonial from CFO |
-| Automatic compliance | Certification: SOC 2 + HIPAA | Customer: Zero compliance violations in 2 years | Feature: auto-updating regulatory database |
+| Automatic compliance | SOC 2 report and HIPAA compliance review | Customer: Zero compliance violations in 2 years | Feature: auto-updating regulatory database |
 
 ## Value Hierarchy
 

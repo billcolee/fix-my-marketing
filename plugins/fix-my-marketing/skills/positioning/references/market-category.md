@@ -137,11 +137,11 @@ The "education tax" is the most important concept in category strategy. When you
 
 | Factor | Low Tax (Existing Category) | Medium Tax (Subcategory) | High Tax (New Category) |
 |--------|---------------------------|-------------------------|------------------------|
-| Sales cycle length | Industry standard | 20-50% longer | 2-5x longer |
+| Sales cycle length | As usual | Longer | Much longer |
 | Content required | Product content | Product + subcategory content | Product + category + problem education |
 | Sales headcount | Standard | Standard + specialists | Evangelists + sales |
-| Marketing spend | Competitive | 1.5x competitive | 3-5x competitive |
-| Time to market awareness | Months | 6-12 months | 2-5 years |
+| Marketing spend | As usual | More | Much more |
+| Time to market awareness | Shortest | Longer | Often years |
 | Analyst relations | Coverage exists | Must pitch subcategory | Must convince analysts the category is real |
 
 ## Decision Framework: Which Strategy?

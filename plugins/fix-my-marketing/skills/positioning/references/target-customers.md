@@ -16,7 +16,7 @@ This distinction is critical and frequently misunderstood:
 
 ### The Bowling Alley Strategy
 
-Think of market adoption like bowling pins. Your best-fit customer segment is the head pin. When you knock it over convincingly, adjacent segments (the next row of pins) fall more easily because:
+This idea is Geoffrey Moore's, from *Crossing the Chasm*. Think of market adoption like bowling pins. Your best-fit customer segment is the head pin. When you knock it over convincingly, adjacent segments (the next row of pins) fall more easily because:
 - You have relevant case studies and social proof
 - Your product has been refined for related use cases
 - Word of mouth travels within connected communities
