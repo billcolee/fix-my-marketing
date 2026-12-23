@@ -1,0 +1,12 @@
+{
+  "name": "fix-my-marketing",
+  "displayName": "Fix My Marketing",
+  "version": "1.0.0",
+  "description": "Positioning, attention, leads, offers, and trust: help for founders whose marketing is not working, built from five well-known marketing books.",
+  "author": {
+    "name": "billcolee"
+  },
+  "homepage": "https://github.com/billcolee/fix-my-marketing",
+  "repository": "https://github.com/billcolee/fix-my-marketing",
+  "license": "MIT"
+}
