@@ -81,7 +81,7 @@ You'll get better answers if you say:
 
 ## What's inside
 
-Only text files. There's no code to run, and nothing in it connects to the internet. You can read every file in the [`plugins`](skills) folder before you install it.
+Only text files. There's no code to run, and nothing in it connects to the internet. You can read every file in the [`skills`](skills) folder before you install it.
 
 ## Credits and license
 
