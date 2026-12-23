@@ -3,7 +3,7 @@ name: leads
 description: 'Turn attention into inquiries with something worth having before people pay, using Claude Hopkins'' "Scientific Advertising". Part of Fix My Marketing. Use when someone asks for a lead magnet, freebie, sample, trial, landing page, or follow-up, or says "people watch but nobody gets in touch", "our leads are rubbish", or "is this ad paying for itself". Covers free first steps, exact claims, follow-up, tracking, and small tests.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Scientific Advertising Framework
