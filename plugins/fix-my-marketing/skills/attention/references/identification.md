@@ -87,7 +87,7 @@ Choose the most attractive role among the ones they'd accept. A role they'd love
 
 ### Step 4: Extend Through a Link
 
-New images must grow out of the accepted one. Marlboro didn't jump from "a filter cigarette" to anything at random: rugged men, then the tattoo, then the ranch each grew out of the one before.
+New images must grow out of the accepted one. Marlboro didn't jump from "a filter cigarette" to anything at random: the rugged men and the tattoo each grew out of what came before.
 
 ## The Believability Test
 

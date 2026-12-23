@@ -19,7 +19,7 @@ This reference covers where desire comes from, how to score it, how to turn feat
 
 ### What Happens When You Fight It
 
-Schwartz uses the American car market of the 1940s and 50s. Chrysler stuck with sensible, compact cars while buyers wanted long, low ones. Ford promoted safety in a year when buyers wanted horsepower. The Edsel spent heavily with no strong desire behind it. In each case the advertising budget was up against what people already wanted.
+Schwartz uses the American car market of the 1940s and 50s. Chrysler stuck with sensible, compact cars while buyers wanted long, low ones. Ford promoted safety in a year when buyers wanted horsepower. The Edsel was a good car with heavy advertising, launched as buyers were turning to cheap, simple compacts. In each case the advertising budget was up against what people already wanted.
 
 **The lesson for client work:** if a brief needs people to want something new, say so early. Teaching a market is slow and expensive. Look for a desire they already have that the product also serves.
 
