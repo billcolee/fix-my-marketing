@@ -1,22 +1,30 @@
 ---
 name: offers
-description: 'Build an offer that is easy to say yes to, using Alex Hormozi''s "$100M Offers". Part of Fix My Marketing. Use when someone asks about pricing, packages, guarantees, bonuses, or naming an offer, or says "people say it is too expensive", "nobody is buying", or "how do I charge more". Covers the value equation, what to include and cut, guarantees, price, honest urgency, and names.'
+description: 'Build an offer that is easy to say yes to, using Alex Hormozi''s "$100M Offers". Part of Fix My Marketing. Use when someone asks about pricing, packages, guarantees, bonuses, or naming an offer, or says "people say it is too expensive", "nobody is buying", or "how do I charge more". Covers what to include and cut, price, guarantees you can afford, honest urgency, and names.'
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Grand Slam Offer Creation Framework
 
-Framework for creating offers so good people feel stupid saying no. What you sell (the offer) matters more than how you sell it or who you sell it to.
+Framework for creating offers so good people feel stupid saying no. Who you sell to matters most, then the offer, then how you sell it.
 
 ## Core Principle
 
-**The offer is the #1 lever in any business: a Grand Slam Offer sells despite mediocre marketing, while the best marketing in the world cannot save a bad offer.** Before optimizing funnels, running more ads, or hiring salespeople, fix the offer. A Grand Slam Offer maximizes Dream Outcome and Perceived Likelihood of Achievement while minimizing Time Delay and Effort & Sacrifice — becoming a category of one with no comparable alternative.
+**Find people who already want the result, then make the offer easy to accept.** A good offer can survive average marketing. Great marketing struggles to save a bad one. Before optimizing funnels, running more ads, or hiring salespeople, fix the offer. A Grand Slam Offer maximizes Dream Outcome and Perceived Likelihood of Achievement while minimizing Time Delay and Effort & Sacrifice — becoming a category of one with no comparable alternative.
+
+## Ground Rules
+
+- **Nothing invented.** Every claim, review, number, limit, and guarantee must be true. Where one is missing, write `[FACT NEEDED: …]` or `[REAL REVIEW NEEDED: …]`, and say who to ask.
+- **The examples are made up.** The companies, prices, and results in this guide show the shape of an answer. Never pass their numbers to a user as facts or typical results.
+- **Only price what you've sold.** Put a price on an extra only if it has really been sold for that. Otherwise say what it does. Never add extras or raise values to make a total look bigger.
+- **Promise what you control.** Guarantee the work, the date, or a refund. Promise a customer result only when records show most customers get it.
+- **Size it to the business.** Most examples here are high-priced US offers. A local service may need one clear package, one promise, and no bonuses at all.
 
 ## Scoring
 
-**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — award ~1.4 points per row answered "yes," rounding to a 0-10 scale. Bands: **9-10** = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **5-6** = value and market are right but risk, bonuses, or scarcity are missing; **<=3** = a commodity priced on cost with no guarantee or reason to act now. Always report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10.
+**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — award ~1.4 points per row answered "yes," rounding to a 0-10 scale. Bands: **9-10** = all/nearly all rows pass (clearly worth more than the price, lower risk, useful extras, hard to compare, a clear name); **5-6** = value and market are right but risk or doubts aren't answered; **<=3** = a commodity priced on cost with no guarantee or reason to act now. Always report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10.
 
 ## The Grand Slam Offer Framework
 
@@ -38,7 +46,7 @@ Framework for creating offers so good people feel stupid saying no. What you sel
 | Context | Application | Example |
 |---------|-------------|---------|
 | **SaaS** | Cut time-to-value | "First dashboard in 5 minutes, not 5 weeks" |
-| **Agency** | Guarantee results to cut risk | "10 qualified leads or you don't pay" |
+| **Agency** | Guarantee results to cut risk | "First campaign live in 14 days, or your setup fee back" |
 | **Info product** | Templates reduce effort | "Fill in the blanks -- no writing from scratch" |
 
 **Copy patterns:**
@@ -48,7 +56,7 @@ Framework for creating offers so good people feel stupid saying no. What you sel
 
 **Ethical boundary:** Back every speed, effort, and results claim with data, or label it aspirational rather than asserting it.
 
-See [references/value-equation.md](references/value-equation.md) when scoring an offer's value: per-lever 1-10 rubric, a composite-score calculator, and lever-interaction effects.
+See [references/value-equation.md](references/value-equation.md) when scoring an offer's value: per-lever 1-10 rubric, how to find the weakest lever, and lever-interaction effects.
 
 ### 2. The Grand Slam Offer
 
@@ -59,8 +67,8 @@ See [references/value-equation.md](references/value-equation.md) when scoring an
 **Key insights:**
 - List every problem and obstacle between the customer and the Dream Outcome; create a solution and delivery vehicle for each
 - Trim & Stack: cut low-value/high-cost solutions, stack high-value/low-cost ones
-- Each component should be nameable, independently valuable, and dollar-valued
-- The sum of component values should be at least 10x the price
+- Each component should solve a problem the customer has mentioned
+- The result should clearly be worth more to them than the price. Show that with their own numbers, not a made-up total
 
 **Product applications:**
 
@@ -72,10 +80,9 @@ See [references/value-equation.md](references/value-equation.md) when scoring an
 
 **Copy patterns:**
 - "Here's everything you get when you join today..."
-- "Total value: $[sum of components]. Your investment: $[price]."
 - "Everything you need to [Dream Outcome] in one package"
 
-**Ethical boundary:** Price each component at what someone would actually pay for it standalone — never inflate values to fake the value-price gap.
+**Ethical boundary:** Only show a price for a component you've really sold at that price. Never inflate values to fake a gap.
 
 See [references/grand-slam-offers.md](references/grand-slam-offers.md) when assembling the full package: problem-solution mapping and the Trim & Stack method worked end to end.
 
@@ -110,37 +117,36 @@ See [references/starving-crowd.md](references/starving-crowd.md) when choosing o
 
 ### 4. Value-Based Pricing
 
-**Core concept:** Charge based on the value you deliver, not your costs — aim for a 10:1 value-to-price ratio.
+**Core concept:** Charge based on what the result is worth to the customer, while covering your costs.
 
-**Why it works:** Low prices attract price-sensitive customers who churn fastest and refer least; premium prices attract committed customers who invest effort, get better results, and stay — while funding exceptional delivery. That's a virtuous cycle.
+**Why it works:** Competing only on price leaves you little to deliver good work with. A price that reflects the result can pay for better service, if customers can see the difference.
 
 **Key insights:**
 - Price is a function of perceived value, not cost
-- Raising prices often increases conversions — price signals quality and seriousness
+- A higher price can signal quality, but it can also lose sales. Test it on new customers before changing it everywhere
 - Anchor against the cost of not solving the problem, not against alternatives
-- Payment plans remove price as an objection without reducing revenue
+- A payment plan can help people who want it but can't pay at once. Keep the total the same by default
 - Price communicates positioning: commodity, premium, or luxury
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **SaaS** | Price on outcomes, not features | "$500/mo for pipeline management that closes 3x more deals" |
-| **Coaching** | Price against the transformation | "$25,000 program that helps consultants add $200K/year" |
-| **Info product** | Price against the alternative | "$2,000 course vs. 3 years of trial-and-error and $50K in mistakes" |
+| **SaaS** | Price on outcomes, not features | "$500/mo, less than the one deal a month you told us you lose to late follow-up" |
+| **Coaching** | Price against the transformation | "$2,500, about the fee from one extra client" |
+| **Info product** | Price against the alternative | "$200 course, about the cost of one hour with an accountant" |
 
 **Copy patterns:**
 - "What would it be worth to you if [Dream Outcome]?"
 - "The cost of doing nothing is $[opportunity cost] per [time period]"
-- "An investment of $[price] for $[10x value] in [outcome]"
 
 See [references/pricing-strategy.md](references/pricing-strategy.md) when setting a price: value-based pricing frameworks, cost-of-inaction anchoring, and payment-plan structures.
 
 ### 5. Bonuses: Value Stacking
 
-**Core concept:** Bonuses are added components that address remaining objections and make the offer feel like an overwhelming deal — each solving a specific problem with an independently justifiable dollar value.
+**Core concept:** Bonuses are added components that address remaining objections and make the offer feel like an overwhelming deal — each solving a specific problem.
 
-**Why it works:** Each bonus is attached to a specific unspoken objection, so the prospect's reasons not to buy are answered before they surface — and once stacked value exceeds the price, the core product reads as "free."
+**Why it works:** Each bonus is attached to a specific unspoken objection, so the prospect's reasons not to buy are answered before they surface.
 
 **Key insights:**
 - Each bonus should kill a specific objection or obstacle to success
@@ -152,46 +158,44 @@ See [references/pricing-strategy.md](references/pricing-strategy.md) when settin
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **SaaS** | Training, templates, priority support | "Bonus: 50 proven email templates ($500 value)" |
-| **Coaching** | Tools, assessments, community | "Bonus: Private Slack community for accountability ($2,000/yr value)" |
-| **Agency** | Strategy docs, competitive analysis | "Bonus: Full competitive SEO audit ($3,000 value)" |
+| **SaaS** | Training, templates, priority support | "Bonus: the 12 follow-up emails our customers use most" |
+| **Coaching** | Tools, assessments, community | "Bonus: a weekly check-in message so you don't drop off" |
+| **Agency** | Strategy docs, competitive analysis | "Bonus: a one-page list of what your three closest competitors promise" |
 
 **Copy patterns:**
-- "Bonus #1: [Name] (a $[value] value) -- FREE"
+- "You also get [name], because [the problem it solves]"
 - "We added this because we noticed [objection] was holding people back"
-- "Total bonus value: $[sum]. Yours free when you join today."
 
-See [references/bonuses-stacking.md](references/bonuses-stacking.md) when designing bonuses: objection-to-bonus mapping, dollar-value assignment, and stack-order strategy.
+See [references/bonuses-stacking.md](references/bonuses-stacking.md) when designing bonuses: objection-to-bonus mapping, when a price is honest, and what order to show them in.
 
 ### 6. Guarantees: Reversing Risk
 
 **Core concept:** Guarantees transfer risk from buyer to seller. The prospect's biggest fear isn't losing money — it's making a bad decision; a strong guarantee makes "yes" psychologically safe.
 
-**Why it works:** Every purchase carries financial, time, reputation, and identity risk, and guarantees neutralize them. Counterintuitively, stronger guarantees reduce refund rates — they signal confidence and attract committed buyers.
+**Why it works:** Every purchase carries financial, time, reputation, and identity risk, and guarantees neutralize them. A stronger guarantee can bring more sales and more refunds, so work out whether you can afford both.
 
 **Key insights:**
-- Five types: unconditional, conditional, anti-guarantee, implied, performance-based
+- Five options: no conditions, with conditions, no refund beyond the legal minimum, proof instead of a promise, and tied to what you deliver
 - Unconditional (full refund, no questions) is simplest and strongest for low-ticket
-- Conditional ("do X steps, or we refund") attracts better clients; anti-guarantees ("all sales final") work when demand exceeds supply
-- Performance-based ("we hit [metric] or you don't pay") is the ultimate risk reversal
-- Name your guarantee, and stack multiple guarantees to reverse multiple risk types
+- Conditional ("do X steps, or we refund") suits work where the customer has to do their part. You can't remove refund rights the law gives customers, so check your country's rules before saying "all sales final"
+- Performance-based ("we do [thing] by [date] or you don't pay") is strongest when you control the result
+- If you name it, make the name match exactly what it pays out
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|-------------|---------|
 | **SaaS** | Trial + money-back | "Try free for 30 days, then 60-day money-back guarantee" |
-| **Coaching** | Conditional + performance-based | "Complete all 12 modules; no 3 new clients = 100% refund" |
-| **Agency** | Performance-based | "50 qualified leads in 90 days or we work free until you get them" |
+| **Coaching** | Conditional + performance-based | "Come to all 6 sessions. If it wasn't worth it, full refund" |
+| **Agency** | Performance-based | "Campaign live by the agreed date, or you don't pay the setup fee" |
 
 **Copy patterns:**
 - "Our [Named] Guarantee: [specific promise] or [consequence]"
 - "Try it for [time period]. If you're not [specific outcome], we'll [reversal]."
-- "You literally cannot lose."
 
 **Ethical boundary:** Make the guarantee frictionless to claim — no fine-print traps or hoops; a guarantee that's hard to invoke destroys trust permanently.
 
-See [references/guarantees.md](references/guarantees.md) when choosing or wording a guarantee: the five types compared, naming strategies, and how to stack them.
+See [references/guarantees.md](references/guarantees.md) when choosing or wording a guarantee: the five types compared, what's safe to promise, and the sums to do first.
 
 ### 7. Scarcity and Urgency
 
@@ -234,15 +238,15 @@ See [references/scarcity-urgency.md](references/scarcity-urgency.md) when adding
 - **G** = Goal (the Dream Outcome in concrete terms)
 - **I** = Indicate a time frame (how fast)
 - **C** = Container word (challenge, blueprint, accelerator, bootcamp, system, formula, masterclass)
-- Use only the elements that serve clarity; test 3-5 names — a name change alone can double conversion
+- Use only the elements that serve clarity; write 3-5 names and test the best two
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **SaaS** | Outcome + speed | "Pipeline Accelerator: Close 3x More Deals in 90 Days" |
-| **Coaching** | Avatar + goal + timeframe | "The 6-Figure Freelancer Blueprint: From $5K to $15K Months in 120 Days" |
-| **Agency** | Lead with the guarantee | "The 50-Lead Guarantee: Qualified Appointments in 60 Days" |
+| **SaaS** | Outcome + speed | "The Same-Day Follow-Up System for Sales Teams" |
+| **Coaching** | Avatar + goal + timeframe | "The First Retainer Plan for Freelance Designers" |
+| **Agency** | Avatar + deadline | "The 14-Day Website for Tradespeople" |
 
 **Copy patterns:**
 - "The [Time Frame] [Avatar] [Goal] [Container]"
@@ -251,7 +255,7 @@ See [references/scarcity-urgency.md](references/scarcity-urgency.md) when adding
 
 **Ethical boundary:** The name may be aspirational but never deceptive — don't promise an outcome in the name (e.g. "6-Figure Blueprint") that customers don't actually reach.
 
-See [references/naming-offers.md](references/naming-offers.md) when naming or A/B-testing a name: the MAGIC breakdown, container-word tables, 20+ worked examples, and test methods.
+See [references/naming-offers.md](references/naming-offers.md) when naming or A/B-testing a name: the MAGIC breakdown, container-word tables, made-up examples, and test methods.
 
 ## Offer Creation Process
 
@@ -262,22 +266,22 @@ To build a Grand Slam Offer from scratch, run the eight sections above in this o
 3. **List every obstacle** — every problem, fear, objection, and friction point on the way.
 4. **Create solutions for each obstacle** — with a delivery vehicle (1-on-1, group, DIY, done-for-you, software, physical).
 5. **Apply Trim & Stack** (§2) — cut low-value/high-cost solutions; keep high-value/low-cost ones.
-6. **Set value-based pricing** (§4) — price at 10-20% of the Dream Outcome's value (10:1 to 5:1).
-7. **Design your bonuses** (§5) — one per remaining objection, each named with a defensible dollar value.
+6. **Set value-based pricing** (§4) — start from what the result is worth to them, check it covers your costs, and check people will pay it.
+7. **Design your bonuses** (§5) — one per remaining objection, and none if there isn't one.
 8. **Choose your guarantee** (§6) — pick the type that fits your model and risk tolerance; name it; make it bold.
 9. **Add ethical scarcity and urgency** (§7) — real limits (seats, cohorts) and real deadlines.
 10. **Name the offer using MAGIC** (§8) — combine avatar, goal, timeframe, container; test 3-5 variations.
 
-See [references/offer-creation-checklist.md](references/offer-creation-checklist.md) to run this process as a fill-in worksheet (per-step prompts, scoring rubric, assembly template), and [references/case-studies.md](references/case-studies.md) for six full before/after offer redesigns (SaaS, coaching, e-commerce, agency, local, info product).
+See [references/offer-creation-checklist.md](references/offer-creation-checklist.md) to run this process as a fill-in worksheet (per-step prompts, scoring rubric, assembly template).
 
 ## Common Mistakes
 
 | Mistake | Why It Fails | Fix |
 |---------|-------------|-----|
 | **Selling a commodity** | Commodities compete on price; you lose | Bundle unique value to become a category of one |
-| **Pricing based on cost** | Leaves value on the table, signals low quality | Price on Dream Outcome value (10:1 rule) |
-| **No guarantee** | Prospect bears all the risk and hesitates | Reverse risk — stronger guarantees reduce refunds |
-| **Vague bonuses** | "Access to community" means nothing | Name each bonus, describe value, assign a dollar amount |
+| **Pricing based on cost** | Leaves value on the table, signals low quality | Start from what the result is worth to them |
+| **No guarantee** | Prospect bears all the risk and hesitates | Add a promise you can keep and afford |
+| **Vague bonuses** | "Access to community" means nothing | Say what each one does and which problem it solves |
 | **Fake scarcity** | Destroys trust when caught | Only 100% real, verifiable scarcity |
 | **Generic naming** | "Business Growth Program" could be anything | Apply the MAGIC formula |
 | **Targeting everyone** | "For anyone" attracts no one | Narrow the avatar until uncomfortable, then go narrower |
@@ -288,12 +292,12 @@ Use this table to audit any existing offer:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Does the offer deliver 10x the price in perceived value? | Feels overpriced | Add bonuses or raise the Dream Outcome |
+| Is the result clearly worth more to them than the price? | Feels overpriced | Show the cost of the problem in their numbers, or change what's included |
 | Is the market a starving crowd (pain + money + targetable + growing)? | Hard to sell regardless | Switch markets or narrow further |
 | Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
-| Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
-| Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
-| Could a competitor offer the exact same thing? | Commodity; price war | Bundle elements that defy comparison |
+| Does every extra answer a real doubt? | Padding, or doubts left open | Cut it, or add the one thing they keep asking about |
+| Is it easy to say yes this week? | "I'll think about it" | Answer the doubt behind it. Mention a deadline or limit only if it's real |
+| Is it hard for a competitor to offer the same thing? | Commodity; price war | Add something only you can deliver |
 | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |
 
 ## Further Reading
